@@ -205,8 +205,8 @@ class _CourseShowcaseScreenState extends State<CourseShowcaseScreen> {
 
               CourseCard(
                 courseCode: 'CSE441',
-                title: 'Phát triển ứng dụng di động đa nền tảng với Flutter',
-                instructor: 'TS. Nguyễn Văn X',
+                title: 'Phát triển ứng dụng di động trên thiết bị di động',
+                instructor: 'TS. Kiều Tuấn Dũng',
                 credits: 3,
                 isPrerequisite: true,
                 onTap: () {
@@ -216,24 +216,11 @@ class _CourseShowcaseScreenState extends State<CourseShowcaseScreen> {
 
               CourseCard(
                 courseCode: 'CSE381',
-                title: 'Phát triển ứng dụng Web chuyên sâu NodeJS và React',
-                instructor: 'ThS. Trần Thị Y',
+                title: 'Nền tảng phát triển Web',
+                instructor: 'ThS. Tạ Chí Hiếu',
                 credits: 3,
                 onTap: () {
-                  updateStatus('Đang xem chi tiết môn CSE381 - Web React');
-                },
-              ),
-
-              CourseCard(
-                courseCode: 'CSE485',
-                title: 'Trí tuệ nhân tạo và học máy ứng dụng',
-                instructor: 'PGS.TS. Lê Văn Z',
-                credits: 4,
-                isPrerequisite: true,
-                onTap: () {
-                  updateStatus(
-                    'Đang xem chi tiết môn CSE485 - Trí tuệ nhân tạo',
-                  );
+                  updateStatus('Đang xem chi tiết môn CSE381 - Web');
                 },
               ),
 
@@ -246,28 +233,6 @@ class _CourseShowcaseScreenState extends State<CourseShowcaseScreen> {
                   updateStatus(
                     'Đang xem chi tiết môn CSE499 - Đồ án tốt nghiệp',
                   );
-                },
-              ),
-
-              CourseCard(
-                courseCode: 'CSE484',
-                title: 'Kiểm thử và đảm bảo chất lượng phần mềm',
-                instructor: 'Giảng viên chuyên ngành',
-                credits: 3,
-                onTap: () {
-                  updateStatus(
-                    'Đang xem chi tiết môn CSE484 - Kiểm thử phần mềm',
-                  );
-                },
-              ),
-
-              CourseCard(
-                courseCode: 'CSE445',
-                title: 'Phát triển phần mềm hướng dịch vụ',
-                instructor: 'Giảng viên chuyên ngành',
-                credits: 3,
-                onTap: () {
-                  updateStatus('Đang xem chi tiết môn CSE445');
                 },
               ),
             ],
